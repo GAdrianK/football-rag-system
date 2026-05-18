@@ -1,0 +1,17 @@
+Question : Qui a gagné la Coupe du Monde 2022 ?
+Réponse : L'Argentine a gagné la Coupe du Monde 2022.
+
+Question : Qui a gagné la Coupe du Monde 2018 ?
+Réponse : La France a gagné la Coupe du Monde 2018.
+
+Question : Qui a remporté la Ligue des champions 2020 ?
+Réponse : Le Bayern Munich a remporté la Ligue des champions 2020.
+
+Question : Qui a gagné l'Euro 2016 ?
+Réponse : Le Portugal a gagné l'Euro 2016.
+
+Question : Combien de Ballons d'Or Lionel Messi a-t-il remportés ?
+Réponse : Lionel Messi a remporté huit Ballons d'Or.
+
+Question : Combien de Ballons d'Or Cristiano Ronaldo a-t-il remportés ?
+Réponse : Cristiano Ronaldo a remporté cinq Ballons d'Or.

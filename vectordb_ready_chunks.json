@@ -1,0 +1,866 @@
+[
+  {
+    "text": "Lionel Messi est un footballeur argentin né en 1987. Il a remporté 8 Ballons d'Or lors de sa carrière fantastique, un record absolu. Il a gagné la",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "messi_wiki.txt",
+      "domaine": "football",
+      "chemin_relatif": "data_football/messi_wiki.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "n record absolu. Il a gagné la Coupe du Monde 2022 avec l'Argentine en battant la France en finale aux tirs au but. Il est souvent considéré comme le",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "messi_wiki.txt",
+      "domaine": "football",
+      "chemin_relatif": "data_football/messi_wiki.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "est souvent considéré comme le GOAT de ce sport.",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "messi_wiki.txt",
+      "domaine": "football",
+      "chemin_relatif": "data_football/messi_wiki.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "Le Bayern Munich est un club allemand fondé en 1900.Il est basé à Munich et joue à l'Allianz Arena.Le Bayern est le club le plus titré du football",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "bayern_munich.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/bayern_munich.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1900
+    }
+  },
+  {
+    "text": "club le plus titré du football allemand.Il a remporté de nombreux titres de Bundesliga et plusieurs Ligues des champions.En 2020, le Bayern Munich a",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "bayern_munich.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/bayern_munich.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1900
+    }
+  },
+  {
+    "text": "ns.En 2020, le Bayern Munich a gagné la Ligue des champions en battant le Paris Saint-Germain en finale.Le club est connu pour sa stabilité, sa",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "bayern_munich.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/bayern_munich.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1900
+    }
+  },
+  {
+    "text": "st connu pour sa stabilité, sa puissance économique et sa régularité européenne.Parmi ses joueurs marquants figurent Franz Beckenbauer, Gerd Müller,",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "bayern_munich.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/bayern_munich.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1900
+    }
+  },
+  {
+    "text": "ranz Beckenbauer, Gerd Müller, Thomas Müller et Manuel Neuer.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "bayern_munich.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/bayern_munich.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1900
+    }
+  },
+  {
+    "text": "Le Real Madrid Club de Fútbol est un club espagnol fondé en 1902.Le club est basé à Madrid et joue ses matchs au stade Santiago-Bernabéu.Le Real",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "real_madrid.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/real_madrid.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1902
+    }
+  },
+  {
+    "text": "tade Santiago-Bernabéu.Le Real Madrid fait partie des clubs les plus titrés de l'histoire du football européen.Il a remporté de nombreuses Ligues des",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "real_madrid.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/real_madrid.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1902
+    }
+  },
+  {
+    "text": "porté de nombreuses Ligues des champions.Le club est célèbre pour avoir accueilli des joueurs comme Alfredo Di Stéfano, Cristiano Ronaldo, Zinédine",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "real_madrid.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/real_madrid.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1902
+    }
+  },
+  {
+    "text": "o, Cristiano Ronaldo, Zinédine Zidane, Luka Modrić et Karim Benzema.En Espagne, il est l'un des grands rivaux du FC Barcelone.Le Real Madrid est",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "real_madrid.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/real_madrid.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1902
+    }
+  },
+  {
+    "text": "C Barcelone.Le Real Madrid est souvent associé à une culture de la victoire et à une forte exposition internationale.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "real_madrid.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/real_madrid.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1902
+    }
+  },
+  {
+    "text": "Le FC Barcelone est un club espagnol fondé en 1899.Le club joue au Camp Nou et est l'une des institutions majeures du football mondial.Barcelone est",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "barcelone.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/barcelone.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "football mondial.Barcelone est connu pour son identité de jeu, son centre de formation La Masia et sa rivalité avec le Real Madrid.Le club a remporté",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "barcelone.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/barcelone.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "Real Madrid.Le club a remporté plusieurs Ligues des champions.Des joueurs comme Johan Cruyff, Ronaldinho, Xavi, Iniesta et Lionel Messi ont marqué son",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "barcelone.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/barcelone.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "et Lionel Messi ont marqué son histoire.Le FC Barcelone a dominé le football européen à plusieurs périodes.Son style de possession et de jeu collectif",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "barcelone.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/barcelone.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "possession et de jeu collectif a influencé durablement le football moderne.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "barcelone.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/barcelone.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "Le Paris Saint-Germain est un club français fondé en 1970.Le club est basé à Paris et évolue au Parc des Princes.Le PSG est devenu une puissance",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "psg.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/psg.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1970
+    }
+  },
+  {
+    "text": "e PSG est devenu une puissance majeure du football français au XXIe siècle.Il a remporté de nombreux titres de champion de France.Le club a accueilli",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "psg.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/psg.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1970
+    }
+  },
+  {
+    "text": "de France.Le club a accueilli des joueurs comme Zlatan Ibrahimović, Neymar, Kylian Mbappé et Lionel Messi.Le PSG a atteint la finale de la Ligue des",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "psg.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/psg.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1970
+    }
+  },
+  {
+    "text": "eint la finale de la Ligue des champions 2020.Il reste l'un des clubs les plus médiatisés d'Europe.Son objectif affiché depuis plusieurs années est de",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "psg.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/psg.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1970
+    }
+  },
+  {
+    "text": "depuis plusieurs années est de remporter la Ligue des champions.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "psg.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/clubs/psg.txt",
+      "catégorie": "clubs",
+      "compétition": "Inconnue",
+      "année": 1970
+    }
+  },
+  {
+    "text": "Lionel Messi est un footballeur argentin né le 24 juin 1987 à Rosario.Il a joué une grande partie de sa carrière au FC Barcelone avant de rejoindre le",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "messi.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/messi.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "arcelone avant de rejoindre le Paris Saint-Germain, puis l'Inter Miami.Messi est connu pour sa qualité de dribble, sa vision du jeu et sa régularité",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "messi.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/messi.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "vision du jeu et sa régularité au plus haut niveau.Il a remporté huit Ballons d'Or.Avec l'Argentine, il a gagné la Coupe du Monde 2022 au Qatar.Il a",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "messi.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/messi.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "pe du Monde 2022 au Qatar.Il a aussi remporté la Copa América 2021.Messi évolue principalement au poste d'attaquant ou de milieu offensif.Il est",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "messi.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/messi.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "t ou de milieu offensif.Il est souvent cité parmi les meilleurs joueurs de l'histoire du football.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "messi.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/messi.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1987
+    }
+  },
+  {
+    "text": "Cristiano Ronaldo est un footballeur portugais né le 5 février 1985 à Funchal.Il a joué pour le Sporting Portugal, Manchester United, le Real Madrid,",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "hester United, le Real Madrid, la Juventus et Al-Nassr.Ronaldo est reconnu pour son efficacité devant le but, son jeu aérien et sa longévité",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "son jeu aérien et sa longévité exceptionnelle.Il a remporté cinq Ballons d'Or.Avec le Portugal, il a gagné l'Euro 2016 et la Ligue des nations 2019.Il",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "t la Ligue des nations 2019.Il fait partie des meilleurs buteurs de l'histoire du football international.Cristiano Ronaldo joue au poste d'attaquant",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "aldo joue au poste d'attaquant.Son nom est souvent associé à une grande discipline de travail et à une carrière marquée par de nombreux records.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "par de nombreux records.",
+    "chunk_id": 6,
+    "metadata": {
+      "source": "ronaldo.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/ronaldo.txt",
+      "catégorie": "joueurs",
+      "compétition": "Inconnue",
+      "année": 1985
+    }
+  },
+  {
+    "text": "Kylian Mbappé est un footballeur français né le 20 décembre 1998 à Paris.Il s'est révélé à l'AS Monaco avant de rejoindre le Paris Saint-Germain",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "joindre le Paris Saint-Germain.Mbappé est connu pour sa vitesse, ses appels en profondeur et sa capacité à faire des différences dans les grands",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "es différences dans les grands matchs.Avec l'équipe de France, il a remporté la Coupe du Monde 2018.Lors de la finale de la Coupe du Monde 2022, il a",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "e la Coupe du Monde 2022, il a inscrit un triplé contre l'Argentine.Il a été l'un des principaux joueurs du PSG pendant plusieurs saisons.Mbappé joue",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "plusieurs saisons.Mbappé joue au poste d'attaquant.Il est considéré comme l'un des visages majeurs du football mondial contemporain.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "contemporain.",
+    "chunk_id": 6,
+    "metadata": {
+      "source": "mbappe.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/mbappe.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "Zinédine Zidane est un ancien footballeur français né le 23 juin 1972 à Marseille.Il a joué notamment à Cannes, Bordeaux, la Juventus et au Real",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "zidane.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/zidane.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1972
+    }
+  },
+  {
+    "text": "rdeaux, la Juventus et au Real Madrid.Zidane évoluait comme milieu offensif.Il a marqué deux buts de la tête en finale de la Coupe du Monde 1998",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "zidane.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/zidane.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1972
+    }
+  },
+  {
+    "text": "nale de la Coupe du Monde 1998 contre le Brésil.Avec l'équipe de France, il a gagné la Coupe du Monde 1998 et l'Euro 2000.Après sa carrière de joueur,",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "zidane.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/zidane.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1972
+    }
+  },
+  {
+    "text": "0.Après sa carrière de joueur, il est devenu entraîneur.Avec le Real Madrid, il a remporté plusieurs Ligues des champions comme entraîneur.Il reste",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "zidane.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/zidane.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1972
+    }
+  },
+  {
+    "text": "ions comme entraîneur.Il reste une figure majeure de l'histoire du football français et mondial.",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "zidane.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/joueurs/zidane.txt",
+      "catégorie": "joueurs",
+      "compétition": "Coupe du Monde",
+      "année": 1972
+    }
+  },
+  {
+    "text": "Le Ballon d'Or est une récompense individuelle attribuée à un joueur considéré comme le meilleur de l'année.Cette distinction est l'une des plus",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "ballon_or.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ballon_or.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "distinction est l'une des plus prestigieuses du football mondial.Lionel Messi en a remporté huit.Cristiano Ronaldo en a remporté cinq.Le Ballon d'Or",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "ballon_or.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ballon_or.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "a remporté cinq.Le Ballon d'Or sert souvent de repère dans les débats sur les plus grands joueurs de l'histoire.",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "ballon_or.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ballon_or.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": null
+    }
+  },
+  {
+    "text": "La Ligue des champions 2020 a été remportée par le Bayern Munich.La finale a opposé le Bayern Munich au Paris Saint-Germain.Le Bayern a gagné 1-0",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "ligue_champions_2020.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ligue_champions_2020.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2020
+    }
+  },
+  {
+    "text": "-Germain.Le Bayern a gagné 1-0 grâce à un but de Kingsley Coman.La phase finale s'est déroulée dans un format particulier au Portugal.Le PSG disputait",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "ligue_champions_2020.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ligue_champions_2020.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2020
+    }
+  },
+  {
+    "text": "r au Portugal.Le PSG disputait la première finale de Ligue des champions de son histoire.Cette édition s'est jouée dans un contexte marqué par la",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "ligue_champions_2020.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ligue_champions_2020.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2020
+    }
+  },
+  {
+    "text": "dans un contexte marqué par la pandémie de Covid-19.",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "ligue_champions_2020.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/ligue_champions_2020.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2020
+    }
+  },
+  {
+    "text": "La Coupe du Monde 2022 s'est déroulée au Qatar.L'Argentine a remporté la compétition.En finale, l'Argentine a battu la France après un match",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "coupe_monde_2022.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2022.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "battu la France après un match spectaculaire terminé à 3-3 puis une séance de tirs au but.Lionel Messi a été l'un des symboles majeurs du tournoi",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "coupe_monde_2022.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2022.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "es symboles majeurs du tournoi.Kylian Mbappé a inscrit trois buts en finale.Cette Coupe du Monde est souvent considérée comme l'une des finales les",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "coupe_monde_2022.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2022.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "ée comme l'une des finales les plus marquantes de l'histoire.",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "coupe_monde_2022.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2022.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "L'Euro 2016 s'est déroulé en France.Le Portugal a remporté la compétition.En finale, le Portugal a battu la France 1-0 après prolongation.Cristiano",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "euro_2016.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/euro_2016.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2016
+    }
+  },
+  {
+    "text": "0 après prolongation.Cristiano Ronaldo est sorti sur blessure pendant la finale.Eder a marqué le but décisif.Ce titre a constitué l'un des plus grands",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "euro_2016.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/euro_2016.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2016
+    }
+  },
+  {
+    "text": "constitué l'un des plus grands succès de l'histoire du football portugais.",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "euro_2016.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/euro_2016.txt",
+      "catégorie": "competitions",
+      "compétition": "Inconnue",
+      "année": 2016
+    }
+  },
+  {
+    "text": "La Coupe du Monde 2018 s'est déroulée en Russie.L'équipe de France a remporté la compétition.En finale, la France a battu la Croatie sur le score de 4",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "coupe_monde_2018.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2018.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2018
+    }
+  },
+  {
+    "text": "u la Croatie sur le score de 4 à 2.Didier Deschamps était le sélectionneur de l'équipe de France.Kylian Mbappé a été l'un des joueurs marquants du",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "coupe_monde_2018.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2018.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2018
+    }
+  },
+  {
+    "text": "l'un des joueurs marquants du tournoi.Antoine Griezmann, Paul Pogba et N'Golo Kanté ont aussi joué un rôle important.Cette victoire a permis à la",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "coupe_monde_2018.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2018.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2018
+    }
+  },
+  {
+    "text": "t.Cette victoire a permis à la France de décrocher sa deuxième Coupe du Monde.",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "coupe_monde_2018.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_2018.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 2018
+    }
+  },
+  {
+    "text": "La Coupe du Monde 1998 s'est déroulée en France.L'équipe de France a remporté la compétition.En finale, la France a battu le Brésil 3-0.Zinédine",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "coupe_monde_1998.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_1998.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "a battu le Brésil 3-0.Zinédine Zidane a marqué deux buts de la tête.Cette victoire a marqué durablement l'histoire du sport français.Aimé Jacquet",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "coupe_monde_1998.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_1998.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "du sport français.Aimé Jacquet était le sélectionneur de l'équipe de France.",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "coupe_monde_1998.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/competitions/coupe_monde_1998.txt",
+      "catégorie": "competitions",
+      "compétition": "Coupe du Monde",
+      "année": 1998
+    }
+  },
+  {
+    "text": "Question : Qui a gagné la Coupe du Monde 2022 ?Réponse : L'Argentine a gagné la Coupe du Monde 2022.Question : Qui a gagné la Coupe du Monde 2018",
+    "chunk_id": 1,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "gagné la Coupe du Monde 2018 ?Réponse : La France a gagné la Coupe du Monde 2018.Question : Qui a remporté la Ligue des champions 2020 ?Réponse : Le",
+    "chunk_id": 2,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "s champions 2020 ?Réponse : Le Bayern Munich a remporté la Ligue des champions 2020.Question : Qui a gagné l'Euro 2016 ?Réponse : Le Portugal a gagné",
+    "chunk_id": 3,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "?Réponse : Le Portugal a gagné l'Euro 2016.Question : Combien de Ballons d'Or Lionel Messi a-t-il remportés ?Réponse : Lionel Messi a remporté huit",
+    "chunk_id": 4,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": ": Lionel Messi a remporté huit Ballons d'Or.Question : Combien de Ballons d'Or Cristiano Ronaldo a-t-il remportés ?Réponse : Cristiano Ronaldo a",
+    "chunk_id": 5,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  },
+  {
+    "text": "?Réponse : Cristiano Ronaldo a remporté cinq Ballons d'Or.",
+    "chunk_id": 6,
+    "metadata": {
+      "source": "questions_reponses.txt",
+      "domaine": "football",
+      "chemin_relatif": "data/raw/faq/questions_reponses.txt",
+      "catégorie": "faq",
+      "compétition": "Coupe du Monde",
+      "année": 2022
+    }
+  }
+]

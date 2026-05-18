@@ -1,0 +1,77 @@
+[
+  {
+    "source": "messi.txt",
+    "category": "joueurs",
+    "relative_path": "data/raw/joueurs/messi.txt"
+  },
+  {
+    "source": "ronaldo.txt",
+    "category": "joueurs",
+    "relative_path": "data/raw/joueurs/ronaldo.txt"
+  },
+  {
+    "source": "mbappe.txt",
+    "category": "joueurs",
+    "relative_path": "data/raw/joueurs/mbappe.txt"
+  },
+  {
+    "source": "zidane.txt",
+    "category": "joueurs",
+    "relative_path": "data/raw/joueurs/zidane.txt"
+  },
+  {
+    "source": "real_madrid.txt",
+    "category": "clubs",
+    "relative_path": "data/raw/clubs/real_madrid.txt"
+  },
+  {
+    "source": "psg.txt",
+    "category": "clubs",
+    "relative_path": "data/raw/clubs/psg.txt"
+  },
+  {
+    "source": "barcelone.txt",
+    "category": "clubs",
+    "relative_path": "data/raw/clubs/barcelone.txt"
+  },
+  {
+    "source": "bayern_munich.txt",
+    "category": "clubs",
+    "relative_path": "data/raw/clubs/bayern_munich.txt"
+  },
+  {
+    "source": "coupe_monde_2018.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/coupe_monde_2018.txt"
+  },
+  {
+    "source": "coupe_monde_2022.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/coupe_monde_2022.txt"
+  },
+  {
+    "source": "ligue_champions_2020.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/ligue_champions_2020.txt"
+  },
+  {
+    "source": "euro_2016.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/euro_2016.txt"
+  },
+  {
+    "source": "ballon_or.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/ballon_or.txt"
+  },
+  {
+    "source": "coupe_monde_1998.txt",
+    "category": "competitions",
+    "relative_path": "data/raw/competitions/coupe_monde_1998.txt"
+  },
+  {
+    "source": "questions_reponses.txt",
+    "category": "faq",
+    "relative_path": "data/raw/faq/questions_reponses.txt"
+  }
+]
